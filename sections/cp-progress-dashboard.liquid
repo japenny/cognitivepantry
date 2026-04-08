@@ -1,0 +1,30 @@
+<section class="cp-section cp-section-bg-white" aria-label="My Progress">
+  <div class="cp-section-container" style="max-width: 720px; margin: 0 auto; padding-top: var(--cp-space-xl); padding-bottom: var(--cp-space-xl);">
+    <h1 class="cp-heading-1" style="margin-bottom: var(--cp-space-lg);">My Progress</h1>
+
+    <div id="cp-progress-dashboard" aria-live="polite">
+      <p class="cp-body-lg" style="text-align: center; color: var(--cp-text-secondary);">Loading your progress&hellip;</p>
+    </div>
+
+    {% render 'cp-disclaimer' %}
+  </div>
+</section>
+
+{{ 'cp-score-client.js' | asset_url | script_tag }}
+{{ 'cp-progress.js' | asset_url | script_tag }}
+
+<script>
+  (function() {
+    var client = new window.ScoreClient();
+    var dashboard = new window.ProgressDashboard(client);
+    dashboard.render('cp-progress-dashboard');
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "CP Progress Dashboard",
+  "settings": [],
+  "presets": [{ "name": "CP Progress Dashboard" }]
+}
+{% endschema %}

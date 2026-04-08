@@ -1,0 +1,9 @@
+{
+  "sections": {
+    "main": {
+      "type": "cp-progress-dashboard",
+      "settings": {}
+    }
+  },
+  "order": ["main"]
+}
