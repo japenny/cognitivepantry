@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing — CognitivePantry</title>
+  <link rel="stylesheet" href="../assets/cp-base.css">
+  <style>
+    .cp-nav { background: #fff; border-bottom: 1px solid var(--cp-border); padding: 0 var(--cp-space-lg); display: flex; align-items: center; gap: var(--cp-space-lg); height: 64px; flex-wrap: wrap; }
+    .cp-nav-brand { font-weight: 700; font-size: var(--cp-font-size-lg); color: var(--cp-green-primary); text-decoration: none; margin-right: auto; }
+    .cp-nav a { color: var(--cp-text-primary); text-decoration: none; font-size: var(--cp-font-size-sm); font-weight: 500; }
+    .cp-nav a:hover { color: var(--cp-green-primary); }
+    .cp-page-hero { background: var(--cp-green-primary); color: #fff; padding: 56px var(--cp-space-lg); text-align: center; }
+    .cp-page-hero h1 { color: #fff; }
+    .cp-section { padding: 64px var(--cp-space-lg); max-width: 860px; margin: 0 auto; }
+    .cp-pricing-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--cp-space-lg); }
+    .cp-pricing-card { border: 2px solid var(--cp-border); border-radius: var(--cp-radius-lg); padding: var(--cp-space-xl); position: relative; }
+    .cp-pricing-card.featured { border-color: var(--cp-green-primary); }
+    .cp-badge { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--cp-green-primary); color: #fff; padding: 4px 20px; border-radius: 999px; font-size: var(--cp-font-size-sm); font-weight: 700; white-space: nowrap; }
+    .cp-price { font-size: 48px; font-weight: 700; color: var(--cp-green-primary); line-height: 1; }
+    .cp-price-period { font-size: var(--cp-font-size-sm); color: var(--cp-text-secondary); }
+    .cp-feature-list { list-style: none; padding: 0; margin: var(--cp-space-lg) 0; }
+    .cp-feature-list li { padding: var(--cp-space-xs) 0; display: flex; align-items: center; gap: var(--cp-space-sm); border-bottom: 1px solid var(--cp-border); }
+    .cp-feature-list li:last-child { border-bottom: none; }
+    .cp-check { color: var(--cp-green-primary); font-weight: 700; font-size: 18px; flex-shrink: 0; }
+    .cp-footer { background: var(--cp-surface); border-top: 1px solid var(--cp-border); padding: var(--cp-space-xl) var(--cp-space-lg); text-align: center; }
+    .cp-footer p { color: var(--cp-text-secondary); font-size: var(--cp-font-size-sm); max-width: 700px; margin: 0 auto var(--cp-space-sm); }
+  </style>
+</head>
+<body>
+
+<nav class="cp-nav">
+  <a href="index.html" class="cp-nav-brand">CognitivePantry</a>
+  <a href="index.html">Home</a>
+  <a href="how-it-works.html">How It Works</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="about.html">About</a>
+  <a href="week-1.html">My Box</a>
+  <a href="my-progress.html">My Progress</a>
+  <a href="caregiver-corner.html">Caregiver Corner</a>
+</nav>
+
+<div class="cp-page-hero">
+  <h1 class="cp-heading-1">Simple, Honest Pricing</h1>
+  <p class="cp-body-lg" style="color: rgba(255,255,255,0.9); margin-top: var(--cp-space-sm);">No hidden fees. Cancel anytime. Your brain is worth it.</p>
+</div>
+
+<section class="cp-section">
+  <div class="cp-pricing-row">
+
+    <!-- Monthly -->
+    <div class="cp-pricing-card">
+      <h2 class="cp-heading-2" style="margin-bottom: var(--cp-space-sm);">Monthly</h2>
+      <div class="cp-price">$19.99</div>
+      <div class="cp-price-period">per month, billed monthly</div>
+      <ul class="cp-feature-list">
+        <li><span class="cp-check">&#10003;</span> New weekly box every 7 days</li>
+        <li><span class="cp-check">&#10003;</span> Word Recall game</li>
+        <li><span class="cp-check">&#10003;</span> Era Trivia game</li>
+        <li><span class="cp-check">&#10003;</span> Guided memory exercises</li>
+        <li><span class="cp-check">&#10003;</span> Caregiver Corner resources</li>
+        <li><span class="cp-check">&#10003;</span> Progress dashboard</li>
+        <li><span class="cp-check">&#10003;</span> Cancel anytime</li>
+      </ul>
+      <a href="#" class="cp-btn cp-btn-secondary" style="display: block; text-align: center;">Get Started Monthly</a>
+    </div>
+
+    <!-- Annual -->
+    <div class="cp-pricing-card featured">
+      <div class="cp-badge">Save $60 — Best Value</div>
+      <h2 class="cp-heading-2" style="margin-bottom: var(--cp-space-sm);">Annual</h2>
+      <div class="cp-price">$179</div>
+      <div class="cp-price-period">per year — that's just $14.92/mo</div>
+      <ul class="cp-feature-list">
+        <li><span class="cp-check">&#10003;</span> New weekly box every 7 days</li>
+        <li><span class="cp-check">&#10003;</span> Word Recall game</li>
+        <li><span class="cp-check">&#10003;</span> Era Trivia game</li>
+        <li><span class="cp-check">&#10003;</span> Guided memory exercises</li>
+        <li><span class="cp-check">&#10003;</span> Caregiver Corner resources</li>
+        <li><span class="cp-check">&#10003;</span> Progress dashboard</li>
+        <li><span class="cp-check">&#10003;</span> Priority email support</li>
+        <li><span class="cp-check">&#10003;</span> 52 weeks of content — all year</li>
+      </ul>
+      <a href="#" class="cp-btn cp-btn-primary" style="display: block; text-align: center;">Get Started Annual</a>
+    </div>
+
+  </div>
+
+  <p class="cp-body" style="text-align: center; color: var(--cp-text-secondary); margin-top: var(--cp-space-xl);">
+    Not sure yet? <a href="week-1.html" style="color: var(--cp-green-primary);">Try Week 1 free</a> — no credit card required.
+  </p>
+</section>
+
+<footer class="cp-footer">
+  <p><strong>CognitivePantry</strong> is designed for entertainment and general wellness purposes only.</p>
+  <p>The content in this box is not intended to diagnose, treat, cure, or prevent any medical condition, including dementia or Alzheimer's disease. Please consult a qualified healthcare professional for medical advice.</p>
+  <p style="margin-top: var(--cp-space-md);">© 2025 CognitivePantry. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 1 — CognitivePantry</title>
+  <link rel="stylesheet" href="../assets/cp-base.css">
+  <style>
+    .cp-nav { background: #fff; border-bottom: 1px solid var(--cp-border); padding: 0 var(--cp-space-lg); display: flex; align-items: center; gap: var(--cp-space-lg); height: 64px; flex-wrap: wrap; }
+    .cp-nav-brand { font-weight: 700; font-size: var(--cp-font-size-lg); color: var(--cp-green-primary); text-decoration: none; margin-right: auto; }
+    .cp-nav a { color: var(--cp-text-primary); text-decoration: none; font-size: var(--cp-font-size-sm); font-weight: 500; }
+    .cp-nav a:hover { color: var(--cp-green-primary); }
+    .cp-box-hero { background: var(--cp-green-primary); color: #fff; padding: 48px var(--cp-space-lg); text-align: center; }
+    .cp-box-hero h1 { color: #fff; margin-bottom: var(--cp-space-xs); }
+    .cp-box-hero p { color: rgba(255,255,255,0.85); }
+    .cp-section { padding: 48px var(--cp-space-lg); max-width: 860px; margin: 0 auto; }
+    .cp-section-divider { border: none; border-top: 2px solid var(--cp-border); margin: 0; }
+    .cp-section-label { display: inline-block; background: var(--cp-green-light); color: var(--cp-green-dark); font-size: var(--cp-font-size-sm); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 14px; border-radius: 999px; margin-bottom: var(--cp-space-md); }
+    .cp-exercise-step { display: flex; gap: var(--cp-space-md); margin-bottom: var(--cp-space-md); }
+    .cp-exercise-num { width: 36px; height: 36px; border-radius: 50%; background: var(--cp-green-primary); color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: var(--cp-font-size-sm); }
+    .cp-caregiver-box { background: var(--cp-green-light); border-radius: var(--cp-radius-lg); padding: var(--cp-space-lg) var(--cp-space-xl); }
+    .cp-caregiver-box h3 { color: var(--cp-green-dark); }
+    .cp-conversation-starter { background: #fff; border: 1px solid var(--cp-green-primary); border-radius: var(--cp-radius); padding: var(--cp-space-md) var(--cp-space-lg); margin-top: var(--cp-space-md); font-style: italic; color: var(--cp-green-dark); font-size: var(--cp-font-size-lg); }
+    .cp-footer { background: var(--cp-surface); border-top: 1px solid var(--cp-border); padding: var(--cp-space-xl) var(--cp-space-lg); text-align: center; }
+    .cp-footer p { color: var(--cp-text-secondary); font-size: var(--cp-font-size-sm); max-width: 700px; margin: 0 auto var(--cp-space-sm); }
+  </style>
+</head>
+<body>
+
+<nav class="cp-nav">
+  <a href="index.html" class="cp-nav-brand">CognitivePantry</a>
+  <a href="index.html">Home</a>
+  <a href="how-it-works.html">How It Works</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="about.html">About</a>
+  <a href="week-1.html">My Box</a>
+  <a href="my-progress.html">My Progress</a>
+  <a href="caregiver-corner.html">Caregiver Corner</a>
+</nav>
+
+<div class="cp-box-hero">
+  <p style="font-size: var(--cp-font-size-sm); letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.7); margin-bottom: var(--cp-space-xs);">Week 1</p>
+  <h1 class="cp-heading-1">The "I Walked Into This Room<br>For A Reason" Edition</h1>
+  <p class="cp-body-lg">Two games + a guided exercise + a caregiver clip. No rush. Just fun.</p>
+</div>
+
+<!-- ── Game 1: Word Recall ─────────────────────────────────────────────────── -->
+<section class="cp-section">
+  <span class="cp-section-label">Game 1</span>
+  <h2 class="cp-heading-2" style="margin-bottom: var(--cp-space-xs);">Word Recall</h2>
+  <p class="cp-body" style="color: var(--cp-text-secondary); margin-bottom: var(--cp-space-lg);">You'll have 30 seconds to study the words, then you'll type back as many as you remember. Ready?</p>
+  <div id="word-recall-game"></div>
+</section>
+
+<hr class="cp-section-divider">
+
+<!-- ── Game 2: Era Trivia ──────────────────────────────────────────────────── -->
+<section class="cp-section">
+  <span class="cp-section-label">Game 2</span>
+  <h2 class="cp-heading-2" style="margin-bottom: var(--cp-space-xs);">Era Trivia</h2>
+  <p class="cp-body" style="color: var(--cp-text-secondary); margin-bottom: var(--cp-space-lg);">Five questions from the good old days. Pick the best answer and see how your memory stacks up.</p>
+  <div id="era-trivia-game"></div>
+</section>
+
+<hr class="cp-section-divider">
+
+<!-- ── Guided Exercise ─────────────────────────────────────────────────────── -->
+<section class="cp-section">
+  <span class="cp-section-label">Guided Exercise</span>
+  <h2 class="cp-heading-2" style="margin-bottom: var(--cp-space-xs);">Build a Memory Palace</h2>
+  <p class="cp-body-lg" style="margin-bottom: var(--cp-space-lg);">The Memory Palace — also called the Method of Loci — is one of the oldest and most powerful memory techniques in the world. Here's how to build yours in under five minutes.</p>
+
+  <div class="cp-exercise-step">
+    <div class="cp-exercise-num">1</div>
+    <div>
+      <p class="cp-body"><strong>Choose a familiar place.</strong> Close your eyes and picture a location you know extremely well — your childhood home, your current living room, a route you walk every day. The more familiar, the better.</p>
+    </div>
+  </div>
+
+  <div class="cp-exercise-step">
+    <div class="cp-exercise-num">2</div>
+    <div>
+      <p class="cp-body"><strong>Identify 5 distinct "stations."</strong> Walk through your place mentally and pick five specific spots in order — the front door, the coat rack, the couch, the TV stand, the coffee table, for example. Always visit them in the same order.</p>
+    </div>
+  </div>
+
+  <div class="cp-exercise-step">
+    <div class="cp-exercise-num">3</div>
+    <div>
+      <p class="cp-body"><strong>Place an image at each station.</strong> Take something you want to remember — a word from the game, a name, a phone number — and create a vivid, ridiculous image of it sitting at each station. The sillier, the more memorable.</p>
+    </div>
+  </div>
+
+  <div class="cp-exercise-step">
+    <div class="cp-exercise-num">4</div>
+    <div>
+      <p class="cp-body"><strong>Walk the palace to recall.</strong> Whenever you need those memories, just take a mental stroll through your palace. You'll be amazed what's waiting at each station.</p>
+    </div>
+  </div>
+
+  <div class="cp-exercise-step">
+    <div class="cp-exercise-num">5</div>
+    <div>
+      <p class="cp-body"><strong>Practice with this week's words.</strong> Go back and play Word Recall again. This time, before the timer runs out, place each word somewhere in your palace. See if your score improves!</p>
+    </div>
+  </div>
+
+  <div class="cp-card" style="background: var(--cp-surface); margin-top: var(--cp-space-lg);">
+    <p class="cp-body"><strong>Did you know?</strong> Memory champions use this exact technique to memorize entire decks of shuffled cards in under two minutes. You're using the same hardware they are — it just takes practice.</p>
+  </div>
+</section>
+
+<hr class="cp-section-divider">
+
+<!-- ── Caregiver Clip ──────────────────────────────────────────────────────── -->
+<section class="cp-section">
+  <span class="cp-section-label">Caregiver Clip</span>
+  <h2 class="cp-heading-2" style="margin-bottom: var(--cp-space-lg);">For the People Who Show Up</h2>
+
+  <div class="cp-caregiver-box">
+    <h3 class="cp-heading-3">This week's tip: Make it a ritual, not a reminder</h3>
+    <p class="cp-body" style="margin-top: var(--cp-space-sm);">One of the most common mistakes caregivers make is turning cognitive activities into tasks — something to check off a list. "Did you do your games today?" can feel like nagging, even when it comes from love.</p>
+    <p class="cp-body" style="margin-top: var(--cp-space-sm);">Instead, try making it a shared ritual. Pour two cups of tea. Sit down together. Play the trivia out loud — "Ooh, I think it was 1977, what do you think?" — and let it be a conversation, not a test. The social engagement is part of the benefit.</p>
+    <p class="cp-body" style="margin-top: var(--cp-space-sm);">Research consistently shows that positive emotional context during cognitive activities improves both engagement and retention. So laugh at the wrong answers. Celebrate the right ones. Show up as a partner, not a coach.</p>
+
+    <div class="cp-conversation-starter">
+      "What's the most ridiculous thing that happened to you this week that you're going to forget by tomorrow?"
+    </div>
+    <p class="cp-body" style="color: var(--cp-text-secondary); margin-top: var(--cp-space-sm); font-size: var(--cp-font-size-sm);">Use this conversation starter to kick off your time together. There are no wrong answers — just stories.</p>
+  </div>
+</section>
+
+<div style="text-align: center; padding: var(--cp-space-lg); border-top: 1px solid var(--cp-border);">
+  <a href="my-progress.html" class="cp-btn cp-btn-primary" style="display: inline-block;">View My Progress</a>
+</div>
+
+<footer class="cp-footer">
+  <p><strong>CognitivePantry</strong> is designed for entertainment and general wellness purposes only.</p>
+  <p>The content in this box is not intended to diagnose, treat, cure, or prevent any medical condition, including dementia or Alzheimer's disease. Please consult a qualified healthcare professional for medical advice.</p>
+  <p style="margin-top: var(--cp-space-md);">© 2025 CognitivePantry. All rights reserved.</p>
+</footer>
+
+<!-- Bundle: all classes without import/export, exposed via window.* -->
+<script src="bundle.js"></script>
+<script>
+  var game1 = new WordRecallGame({
+    containerId: 'word-recall-game',
+    gameType: 'word-recall',
+    weekId: 'week-1',
+    words: ['umbrella', 'telescope', 'cinnamon', 'penguin', 'accordion', 'lighthouse', 'marshmallow', 'compass', 'flamingo', 'spaghetti', 'typewriter', 'dandelion'],
+    displayTimeMs: 30000,
+  });
+  game1.init();
+
+  var game2 = new EraTriviaGame({
+    containerId: 'era-trivia-game',
+    gameType: 'era-trivia',
+    weekId: 'week-1',
+    questions: [
+      { question: 'What did a gallon of milk cost in 1975?', options: ['$0.89', '$1.57', '$2.25', '$0.45'], correctIndex: 1 },
+      { question: 'Who won the World Series in 1972?', options: ['Cincinnati Reds', 'Oakland Athletics', 'New York Yankees', 'Pittsburgh Pirates'], correctIndex: 1 },
+      { question: 'What year did the first Star Wars movie come out?', options: ['1975', '1976', '1977', '1978'], correctIndex: 2 },
+      { question: 'Which TV show debuted in 1972?', options: ['Happy Days', 'M*A*S*H', 'The Waltons', 'All of the above'], correctIndex: 3 },
+      { question: 'What was the average price of a new house in 1975?', options: ['$22,500', '$39,300', '$42,600', '$55,000'], correctIndex: 1 },
+    ],
+    feedbackDelayMs: 1200,
+  });
+  game2.init();
+</script>
+
+</body>
+</html>
