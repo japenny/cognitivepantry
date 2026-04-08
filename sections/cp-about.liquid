@@ -1,0 +1,51 @@
+<section class="cp-section cp-section-bg-white" aria-label="About CognitivePantry">
+  <div class="cp-section-container" style="max-width: 720px; margin: 0 auto; padding-top: var(--cp-space-xl); padding-bottom: var(--cp-space-xl);">
+    <h1 class="cp-heading-1" style="text-align: center; margin-bottom: var(--cp-space-lg);">{{ section.settings.heading }}</h1>
+
+    <div class="cp-body-lg" style="margin-bottom: var(--cp-space-xl);">
+      {{ section.settings.story }}
+    </div>
+
+    {% if section.settings.mission != blank %}
+      <div class="cp-section-bg-green" style="border-radius: 12px; padding: var(--cp-space-lg); margin-bottom: var(--cp-space-xl);">
+        {% if section.settings.mission_heading != blank %}
+          <h2 class="cp-heading-2" style="margin-bottom: var(--cp-space-md);">{{ section.settings.mission_heading }}</h2>
+        {% endif %}
+        <p class="cp-body-lg">{{ section.settings.mission }}</p>
+      </div>
+    {% endif %}
+
+    {% if section.settings.cta_text != blank %}
+      <div style="text-align: center;">
+        <a href="{{ section.settings.cta_link }}" class="cp-btn cp-btn-primary">
+          {{ section.settings.cta_text }}
+        </a>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "CP About",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "About CognitivePantry" },
+    {
+      "type": "richtext",
+      "id": "story",
+      "label": "Story",
+      "default": "<p>It started with a simple observation: keeping an aging brain engaged doesn't have to feel like a chore. Too many memory-care programs felt clinical, serious, or just plain boring — and that wasn't good enough.</p><p>We believed brain training could be fun. That memory exercises could be clever and charming. That the people who needed them most deserved to smile while they worked.</p><p>CognitivePantry was born from that belief. We curate weekly themed boxes — delivered straight to your inbox — packed with brain games, memory exercises, and a healthy dose of humor. Because a sharp mind deserves a good laugh too.</p>"
+    },
+    { "type": "text", "id": "mission_heading", "label": "Mission heading", "default": "Our Mission" },
+    {
+      "type": "textarea",
+      "id": "mission",
+      "label": "Mission statement",
+      "default": "To make memory care joyful, accessible, and just a little bit ridiculous. Because laughter is the best medicine — unless you forgot to take your actual medicine, in which case, take that too."
+    },
+    { "type": "text", "id": "cta_text", "label": "Button text", "default": "See Our Plans" },
+    { "type": "url", "id": "cta_link", "label": "Button link" }
+  ],
+  "presets": [{ "name": "CP About" }]
+}
+{% endschema %}

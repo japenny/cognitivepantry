@@ -1,0 +1,66 @@
+<section class="cp-section cp-section-bg-light" aria-label="CognitivePantry pricing">
+  <div class="cp-section-container" style="text-align: center; padding-top: var(--cp-space-xl); padding-bottom: var(--cp-space-xl);">
+    <h1 class="cp-heading-1">{{ section.settings.heading }}</h1>
+    <p class="cp-body-lg" style="max-width: 540px; margin: 0 auto var(--cp-space-lg);">
+      {{ section.settings.subheading }}
+    </p>
+
+    <div class="cp-grid-2" style="max-width: 720px; margin: 0 auto;">
+
+      <!-- Monthly Card -->
+      <div class="cp-card" style="display: flex; flex-direction: column; gap: var(--cp-space-md);">
+        <h3 class="cp-heading-3">Monthly</h3>
+        <p style="font-size: var(--cp-font-size-3xl); font-weight: 700; color: #2E7D32; margin: 0;">
+          $19.99<span style="font-size: var(--cp-font-size-base); font-weight: 400; color: inherit;">/mo</span>
+        </p>
+        <ul style="list-style: none; padding: 0; margin: 0; text-align: left;">
+          <li class="cp-body" style="padding: var(--cp-space-xs) 0;">&#10003; Weekly themed brain box</li>
+          <li class="cp-body" style="padding: var(--cp-space-xs) 0;">&#10003; Two brain games per week</li>
+          <li class="cp-body" style="padding: var(--cp-space-xs) 0;">&#10003; Guided memory exercises</li>
+          <li class="cp-body" style="padding: var(--cp-space-xs) 0;">&#10003; Weekly caregiver tip</li>
+          <li class="cp-body" style="padding: var(--cp-space-xs) 0;">&#10003; Progress tracking</li>
+          <li class="cp-body" style="padding: var(--cp-space-xs) 0;">&#10003; Cancel anytime</li>
+        </ul>
+        <a href="{{ section.settings.monthly_link }}" class="cp-btn cp-btn-secondary" style="width: 100%; text-align: center; margin-top: auto;">
+          Choose Monthly
+        </a>
+      </div>
+
+      <!-- Annual Card -->
+      <div class="cp-card" style="display: flex; flex-direction: column; gap: var(--cp-space-md); border: 2px solid #2E7D32; position: relative;">
+        <span style="display: inline-block; background-color: #2E7D32; color: #fff; font-size: var(--cp-font-size-sm); font-weight: 600; padding: 4px 14px; border-radius: 9999px; align-self: flex-start;">
+          Save $60
+        </span>
+        <h3 class="cp-heading-3">Annual</h3>
+        <div>
+          <p style="font-size: var(--cp-font-size-3xl); font-weight: 700; color: #2E7D32; margin: 0;">
+            $179<span style="font-size: var(--cp-font-size-base); font-weight: 400; color: inherit;">/yr</span>
+          </p>
+          <p class="cp-body" style="margin: var(--cp-space-xs) 0 0;">That's just $14.92/mo</p>
+        </div>
+        <ul style="list-style: none; padding: 0; margin: 0; text-align: left;">
+          <li class="cp-body" style="padding: var(--cp-space-xs) 0;">&#10003; Everything in Monthly</li>
+          <li class="cp-body" style="padding: var(--cp-space-xs) 0;">&#10003; 2 months free</li>
+          <li class="cp-body" style="padding: var(--cp-space-xs) 0;">&#10003; Best value</li>
+        </ul>
+        <a href="{{ section.settings.annual_link }}" class="cp-btn cp-btn-primary" style="width: 100%; text-align: center; margin-top: auto;">
+          Choose Annual
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "CP Pricing",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Simple, Honest Pricing" },
+    { "type": "textarea", "id": "subheading", "label": "Subheading" },
+    { "type": "url", "id": "monthly_link", "label": "Monthly plan link" },
+    { "type": "url", "id": "annual_link", "label": "Annual plan link" }
+  ],
+  "presets": [{ "name": "CP Pricing" }]
+}
+{% endschema %}

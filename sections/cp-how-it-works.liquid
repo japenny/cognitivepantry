@@ -1,0 +1,80 @@
+<section class="cp-section cp-section-bg-white" aria-label="How CognitivePantry works">
+  <div class="cp-section-container" style="text-align: center; padding-top: var(--cp-space-xl); padding-bottom: var(--cp-space-xl);">
+    <h1 class="cp-heading-1">{{ section.settings.heading }}</h1>
+    <p class="cp-body-lg" style="max-width: 600px; margin: 0 auto var(--cp-space-lg);">
+      {{ section.settings.intro }}
+    </p>
+
+    <div style="max-width: 720px; margin: 0 auto var(--cp-space-xl);">
+      {% for block in section.blocks %}
+        {% if block.type == "step" %}
+          <div style="display: flex; align-items: flex-start; gap: var(--cp-space-lg); margin-bottom: var(--cp-space-lg); text-align: left;">
+            <div style="flex-shrink: 0; width: 56px; height: 56px; border-radius: 50%; background-color: #2E7D32; color: #fff; display: flex; align-items: center; justify-content: center; font-size: var(--cp-font-size-xl); font-weight: 700;">
+              {{ forloop.index }}
+            </div>
+            <div>
+              <h3 class="cp-heading-3" style="margin-bottom: var(--cp-space-xs);">{{ block.settings.title }}</h3>
+              <p class="cp-body">{{ block.settings.description }}</p>
+            </div>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+
+    {% if section.settings.cta_text != blank %}
+      <a href="{{ section.settings.cta_link }}" class="cp-btn cp-btn-primary">
+        {{ section.settings.cta_text }}
+      </a>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "CP How It Works",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "How It Works" },
+    { "type": "textarea", "id": "intro", "label": "Intro paragraph" },
+    { "type": "text", "id": "cta_text", "label": "Button text", "default": "Get Started" },
+    { "type": "url", "id": "cta_link", "label": "Button link" }
+  ],
+  "blocks": [
+    {
+      "type": "step",
+      "name": "Step",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Step title" },
+        { "type": "textarea", "id": "description", "label": "Step description" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "CP How It Works",
+      "blocks": [
+        {
+          "type": "step",
+          "settings": {
+            "title": "Subscribe",
+            "description": "Pick your plan — monthly or annual. That's it. No apps to download, no equipment to buy, no complicated setup."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Open Your Weekly Box",
+            "description": "Every Monday, you'll get an email with your new themed box. Inside: two brain games, a guided memory exercise, and a caregiver tip."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Play, Learn, Laugh",
+            "description": "Work through the games at your own pace during the week. Track your progress. Discover that you're sharper than you thought."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

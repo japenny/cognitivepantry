@@ -1,0 +1,15 @@
+{
+  "sections": {
+    "main": {
+      "type": "cp-about",
+      "settings": {
+        "heading": "About CognitivePantry",
+        "mission_heading": "Our Mission",
+        "mission": "To make memory care joyful, accessible, and just a little bit ridiculous. Because laughter is the best medicine — unless you forgot to take your actual medicine, in which case, take that too.",
+        "cta_text": "See Our Plans",
+        "cta_link": "/pages/pricing"
+      }
+    }
+  },
+  "order": ["main"]
+}

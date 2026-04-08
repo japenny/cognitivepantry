@@ -1,0 +1,20 @@
+{
+  "sections": {
+    "main": {
+      "type": "cp-how-it-works",
+      "settings": {
+        "heading": "How It Works",
+        "intro": "Three simple steps to a sharper, more entertained brain. No lab coats required.",
+        "cta_text": "Get Started",
+        "cta_link": "/pages/pricing"
+      },
+      "blocks": {
+        "step1": { "type": "step", "settings": { "title": "Subscribe", "description": "Pick your plan — monthly or annual. That's it. No apps to download, no equipment to buy, no complicated setup." } },
+        "step2": { "type": "step", "settings": { "title": "Open Your Weekly Box", "description": "Every Monday, you'll get an email with your new themed box. Inside: two brain games, a guided memory exercise, and a caregiver tip." } },
+        "step3": { "type": "step", "settings": { "title": "Play, Learn, Laugh", "description": "Work through the games at your own pace during the week. Track your progress. Discover that you're sharper than you thought." } }
+      },
+      "block_order": ["step1", "step2", "step3"]
+    }
+  },
+  "order": ["main"]
+}

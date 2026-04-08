@@ -1,0 +1,12 @@
+{
+  "sections": {
+    "main": {
+      "type": "cp-pricing",
+      "settings": {
+        "heading": "Simple, Honest Pricing",
+        "subheading": "One plan. Everything included. No hidden fees, no upsells, no surprises — well, except the funny ones in your weekly box."
+      }
+    }
+  },
+  "order": ["main"]
+}
