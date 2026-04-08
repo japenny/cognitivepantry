@@ -1,0 +1,19 @@
+{%- comment -%}
+  Shared wrapper for all CognitivePantry games.
+  Usage: {% render 'cp-game-wrapper', game_id: 'word-recall-week-1' %}
+{%- endcomment -%}
+
+<div
+  id="{{ game_id }}"
+  class="cp-game-container"
+  role="region"
+  aria-label="Interactive brain game"
+  data-cp-interactive
+  style="min-height: 300px;"
+>
+  <noscript>
+    <p class="cp-body" style="text-align: center; padding: var(--cp-space-lg);">
+      This game requires JavaScript to run. Please enable JavaScript in your browser settings.
+    </p>
+  </noscript>
+</div>

@@ -1,0 +1,60 @@
+<div class="cp-section cp-section-bg-white">
+  <div class="cp-section-container">
+    {% render 'cp-game-wrapper', game_id: section.settings.game_id %}
+  </div>
+</div>
+
+{{ 'cp-score-client.js' | asset_url | script_tag }}
+{{ 'cp-game-engine.js' | asset_url | script_tag }}
+{{ 'cp-era-trivia.js' | asset_url | script_tag }}
+
+<script>
+  (function() {
+    var questions = [];
+    {% for block in section.blocks %}
+      questions.push({
+        question: {{ block.settings.question | json }},
+        options: [
+          {{ block.settings.option_a | json }},
+          {{ block.settings.option_b | json }},
+          {{ block.settings.option_c | json }},
+          {{ block.settings.option_d | json }}
+        ],
+        correctIndex: {{ block.settings.correct_index }},
+      });
+    {% endfor %}
+
+    var game = new window.EraTriviaGame({
+      containerId: {{ section.settings.game_id | json }},
+      gameType: 'era-trivia',
+      weekId: {{ section.settings.week_id | json }},
+      questions: questions,
+    });
+    game.init();
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "CP Era Trivia Game",
+  "settings": [
+    { "type": "text", "id": "game_id", "label": "Game container ID", "default": "era-trivia-1", "info": "Must be unique on the page" },
+    { "type": "text", "id": "week_id", "label": "Week ID", "default": "week-1", "info": "Used for score tracking" }
+  ],
+  "blocks": [
+    {
+      "type": "question",
+      "name": "Question",
+      "settings": [
+        { "type": "textarea", "id": "question", "label": "Question" },
+        { "type": "text", "id": "option_a", "label": "Option A" },
+        { "type": "text", "id": "option_b", "label": "Option B" },
+        { "type": "text", "id": "option_c", "label": "Option C" },
+        { "type": "text", "id": "option_d", "label": "Option D" },
+        { "type": "range", "id": "correct_index", "label": "Correct answer (0=A, 1=B, 2=C, 3=D)", "min": 0, "max": 3, "step": 1, "default": 0 }
+      ]
+    }
+  ],
+  "presets": [{ "name": "CP Era Trivia Game" }]
+}
+{% endschema %}

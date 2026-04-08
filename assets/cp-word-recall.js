@@ -116,3 +116,8 @@ export class WordRecallGame extends CognitivePantryGame {
     this.finish();
   }
 }
+
+// Make available globally for Shopify Liquid sections
+if (typeof window !== 'undefined') {
+  window.WordRecallGame = WordRecallGame;
+}

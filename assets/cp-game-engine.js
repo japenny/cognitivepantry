@@ -66,3 +66,8 @@ export class CognitivePantryGame {
 
   init() {}
 }
+
+// Make available globally for Shopify Liquid sections
+if (typeof window !== 'undefined') {
+  window.CognitivePantryGame = CognitivePantryGame;
+}

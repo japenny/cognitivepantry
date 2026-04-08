@@ -103,3 +103,8 @@ export class EraTriviaGame extends CognitivePantryGame {
     this.finish();
   }
 }
+
+// Make available globally for Shopify Liquid sections
+if (typeof window !== 'undefined') {
+  window.EraTriviaGame = EraTriviaGame;
+}

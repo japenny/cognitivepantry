@@ -43,3 +43,8 @@ export class ScoreClient {
     return this.getAllScores().length;
   }
 }
+
+// Make available globally for Shopify Liquid sections
+if (typeof window !== 'undefined') {
+  window.ScoreClient = ScoreClient;
+}

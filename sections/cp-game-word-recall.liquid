@@ -1,0 +1,38 @@
+<div class="cp-section cp-section-bg-white">
+  <div class="cp-section-container">
+    {% render 'cp-game-wrapper', game_id: section.settings.game_id %}
+  </div>
+</div>
+
+{{ 'cp-score-client.js' | asset_url | script_tag }}
+{{ 'cp-game-engine.js' | asset_url | script_tag }}
+{{ 'cp-word-recall.js' | asset_url | script_tag }}
+
+<script>
+  (function() {
+    var words = {{ section.settings.words | split: ',' | json }};
+    words = words.map(function(w) { return w.trim(); }).filter(function(w) { return w.length > 0; });
+
+    var game = new window.WordRecallGame({
+      containerId: {{ section.settings.game_id | json }},
+      gameType: 'word-recall',
+      weekId: {{ section.settings.week_id | json }},
+      words: words,
+      displayTimeMs: {{ section.settings.display_seconds | times: 1000 }},
+    });
+    game.init();
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "CP Word Recall Game",
+  "settings": [
+    { "type": "text", "id": "game_id", "label": "Game container ID", "default": "word-recall-1", "info": "Must be unique on the page" },
+    { "type": "text", "id": "week_id", "label": "Week ID", "default": "week-1", "info": "Used for score tracking (e.g., week-1, week-2)" },
+    { "type": "textarea", "id": "words", "label": "Words (comma-separated)", "default": "apple, bicycle, candle, dolphin, elephant, fountain, guitar, hammock, island, jellyfish, kettle, lantern", "info": "Enter 8-15 words separated by commas" },
+    { "type": "range", "id": "display_seconds", "label": "Display time (seconds)", "min": 10, "max": 60, "step": 5, "default": 30 }
+  ],
+  "presets": [{ "name": "CP Word Recall Game" }]
+}
+{% endschema %}
