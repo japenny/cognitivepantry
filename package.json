@@ -1,0 +1,13 @@
+{
+  "name": "cognitivepantry",
+  "private": true,
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev": "shopify theme dev --store cognitivepantry.myshopify.com"
+  },
+  "devDependencies": {
+    "vitest": "^3.1.1",
+    "jsdom": "^26.1.0"
+  }
+}
