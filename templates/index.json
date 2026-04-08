@@ -1,0 +1,36 @@
+{
+  "sections": {
+    "hero": {
+      "type": "cp-hero",
+      "settings": {
+        "heading": "Nourish Your Memory",
+        "subheading": "Weekly brain games, guided exercises, and a few laughs — delivered to your inbox every Monday. Because staying sharp should be fun, not homework.",
+        "cta_text": "Start Your Subscription",
+        "cta_link": "/pages/pricing"
+      }
+    },
+    "features": {
+      "type": "cp-features-preview",
+      "settings": {
+        "heading": "What's In Your Weekly Box",
+        "description": "Every Monday, a fresh box of brain-nourishing content lands in your inbox. Here's what's inside."
+      },
+      "blocks": {
+        "games": { "type": "feature", "settings": { "icon": "🧩", "title": "Brain Games", "description": "Two interactive puzzles per week. Word recall, trivia, and more — scored so you can track your progress." } },
+        "exercises": { "type": "feature", "settings": { "icon": "🧠", "title": "Guided Exercises", "description": "Real memory techniques that actually work. Memory palaces, chunking, association — taught step by step." } },
+        "caregiver": { "type": "feature", "settings": { "icon": "💚", "title": "Caregiver Corner", "description": "Resources for family members. Tips for encouraging without nagging, and ways to make it a shared activity." } }
+      },
+      "block_order": ["games", "exercises", "caregiver"]
+    },
+    "testimonials": {
+      "type": "cp-testimonials",
+      "settings": { "heading": "What People Are Saying" },
+      "blocks": {
+        "t1": { "type": "testimonial", "settings": { "quote": "I look forward to Mondays now. The trivia about the 70s had me laughing — and I actually remembered all 10 grocery items this week!", "attribution": "Margaret, 72" } },
+        "t2": { "type": "testimonial", "settings": { "quote": "I got this for my dad and he loves it. The caregiver tips helped me understand how to talk about memory without making it awkward.", "attribution": "Sarah, caregiver" } }
+      },
+      "block_order": ["t1", "t2"]
+    }
+  },
+  "order": ["hero", "features", "testimonials"]
+}

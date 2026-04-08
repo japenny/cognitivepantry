@@ -1,0 +1,24 @@
+<section class="cp-section cp-section-bg-green" aria-label="Welcome to CognitivePantry">
+  <div class="cp-section-container" style="text-align: center; padding-top: var(--cp-space-xl); padding-bottom: var(--cp-space-xl);">
+    <h1 class="cp-heading-1">{{ section.settings.heading }}</h1>
+    <p class="cp-body-lg" style="max-width: 640px; margin: 0 auto var(--cp-space-lg);">
+      {{ section.settings.subheading }}
+    </p>
+    <a href="{{ section.settings.cta_link }}" class="cp-btn cp-btn-primary" style="font-size: var(--cp-font-size-lg); padding: 16px 48px;">
+      {{ section.settings.cta_text }}
+    </a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "CP Hero",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Nourish Your Memory" },
+    { "type": "textarea", "id": "subheading", "label": "Subheading", "default": "Weekly brain games, guided exercises, and a few laughs — delivered to your inbox every Monday. Because staying sharp should be fun, not homework." },
+    { "type": "text", "id": "cta_text", "label": "Button text", "default": "Start Your Subscription" },
+    { "type": "url", "id": "cta_link", "label": "Button link" }
+  ],
+  "presets": [{ "name": "CP Hero" }]
+}
+{% endschema %}

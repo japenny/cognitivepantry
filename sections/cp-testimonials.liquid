@@ -1,0 +1,47 @@
+<section class="cp-section cp-section-bg-light" aria-label="What people are saying">
+  <div class="cp-section-container">
+    <h2 class="cp-heading-2" style="text-align: center;">{{ section.settings.heading }}</h2>
+    <div class="cp-grid-2" style="margin-top: var(--cp-space-lg);">
+      {% for block in section.blocks %}
+        <div class="cp-card">
+          <blockquote style="margin: 0;">
+            <p class="cp-body-lg" style="font-style: italic; margin-bottom: var(--cp-space-sm);">
+              "{{ block.settings.quote }}"
+            </p>
+            <footer class="cp-body" style="font-weight: 600; color: var(--cp-green-primary);">
+              — {{ block.settings.attribution }}
+            </footer>
+          </blockquote>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "CP Testimonials",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "What People Are Saying" }
+  ],
+  "blocks": [
+    {
+      "type": "testimonial",
+      "name": "Testimonial",
+      "settings": [
+        { "type": "textarea", "id": "quote", "label": "Quote" },
+        { "type": "text", "id": "attribution", "label": "Attribution" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "CP Testimonials",
+      "blocks": [
+        { "type": "testimonial", "settings": { "quote": "I look forward to Mondays now. The trivia about the 70s had me laughing — and I actually remembered all 10 grocery items this week!", "attribution": "Margaret, 72" } },
+        { "type": "testimonial", "settings": { "quote": "I got this for my dad and he loves it. The caregiver tips helped me understand how to talk about memory without making it awkward.", "attribution": "Sarah, caregiver" } }
+      ]
+    }
+  ]
+}
+{% endschema %}
