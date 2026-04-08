@@ -1,0 +1,45 @@
+{
+  "sections": {
+    "header": {
+      "type": "cp-weekly-box-header",
+      "settings": {
+        "week_label": "Week 1",
+        "theme_title": "The 'I Walked Into This Room For A Reason' Edition",
+        "theme_description": "This week we're tackling that universal experience of walking into a room and forgetting why."
+      }
+    },
+    "game1": {
+      "type": "cp-game-word-recall",
+      "settings": {
+        "game_id": "word-recall-week-1",
+        "week_id": "week-1",
+        "words": "umbrella, telescope, cinnamon, penguin, accordion, lighthouse, marshmallow, compass, flamingo, spaghetti, typewriter, dandelion",
+        "display_seconds": 30
+      }
+    },
+    "game2": {
+      "type": "cp-game-era-trivia",
+      "settings": { "game_id": "era-trivia-week-1", "week_id": "week-1" },
+      "blocks": {
+        "q1": { "type": "question", "settings": { "question": "What did a gallon of milk cost in 1975?", "option_a": "$0.89", "option_b": "$1.57", "option_c": "$2.25", "option_d": "$0.45", "correct_index": 1 } }
+      },
+      "block_order": ["q1"]
+    },
+    "exercise": {
+      "type": "cp-exercise",
+      "settings": {
+        "title": "This Week's Exercise: The Memory Palace",
+        "video_url": "",
+        "content": "<p>The Memory Palace is one of the oldest memory techniques ever discovered. Today, you're going to use it to remember your grocery list.</p>"
+      }
+    },
+    "caregiver": {
+      "type": "cp-caregiver-clip",
+      "settings": {
+        "title": "Caregiver Tip: Making Memory Exercises Feel Like Play",
+        "conversation_starter": "Ask them about the Word Recall game — 'Did you get all 12? I only got 8!'"
+      }
+    }
+  },
+  "order": ["header", "game1", "game2", "exercise", "caregiver"]
+}

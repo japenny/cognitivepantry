@@ -1,0 +1,43 @@
+<section class="cp-section cp-section-bg-white" aria-label="{{ section.settings.title }}">
+  <div class="cp-section-container" style="max-width: 720px; margin: 0 auto; padding-top: var(--cp-space-xl); padding-bottom: var(--cp-space-xl);">
+    <h2 class="cp-heading-2" style="margin-bottom: var(--cp-space-lg);">
+      ❤️ {{ section.settings.title }}
+    </h2>
+
+    {% if section.settings.content != blank %}
+      <div class="cp-card" style="border-left: 4px solid var(--cp-green-primary); margin-bottom: var(--cp-space-md);">
+        <div class="cp-body-lg">
+          {{ section.settings.content }}
+        </div>
+      </div>
+    {% endif %}
+
+    {% if section.settings.conversation_starter != blank %}
+      <div style="background-color: var(--cp-yellow-accent); border-radius: var(--cp-radius-md); padding: var(--cp-space-md);">
+        <p style="font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cp-text-secondary); margin-bottom: var(--cp-space-xs);">
+          Conversation Starter
+        </p>
+        <p class="cp-body-lg" style="color: var(--cp-text-primary); margin: 0;">
+          {{ section.settings.conversation_starter }}
+        </p>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "CP Caregiver Clip",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Title", "default": "Caregiver Tip" },
+    {
+      "type": "richtext",
+      "id": "content",
+      "label": "Tip content",
+      "default": "<p>One of the most powerful things you can do as a caregiver is play alongside your loved one. Not correcting, not teaching — just playing. When they see you struggling to remember a word too, it normalises the challenge and takes the pressure off.</p><p>Try doing this week's Word Recall game at the same time and comparing scores afterwards. A little friendly competition goes a long way.</p>"
+    },
+    { "type": "textarea", "id": "conversation_starter", "label": "Conversation starter (optional)", "info": "Leave blank to hide the yellow accent box" }
+  ],
+  "presets": [{ "name": "CP Caregiver Clip" }]
+}
+{% endschema %}

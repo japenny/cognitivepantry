@@ -1,0 +1,43 @@
+<section class="cp-section cp-section-bg-light" aria-label="{{ section.settings.title }}">
+  <div class="cp-section-container" style="max-width: 720px; margin: 0 auto; padding-top: var(--cp-space-xl); padding-bottom: var(--cp-space-xl);">
+    <h2 class="cp-heading-2" style="margin-bottom: var(--cp-space-lg);">
+      🧠 {{ section.settings.title }}
+    </h2>
+
+    {% if section.settings.video_url != blank %}
+      <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: var(--cp-radius-md); margin-bottom: var(--cp-space-lg);">
+        <iframe
+          src="{{ section.settings.video_url }}"
+          style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          title="{{ section.settings.title }}"
+          loading="lazy"
+        ></iframe>
+      </div>
+    {% endif %}
+
+    {% if section.settings.content != blank %}
+      <div class="cp-body-lg">
+        {{ section.settings.content }}
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "CP Exercise",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Title", "default": "This Week's Exercise" },
+    { "type": "text", "id": "video_url", "label": "Video embed URL", "info": "Paste the embed URL (not the watch URL) from YouTube or Vimeo" },
+    {
+      "type": "richtext",
+      "id": "content",
+      "label": "Exercise content",
+      "default": "<p>The Memory Palace is one of the oldest memory techniques ever discovered. Also known as the Method of Loci, it was used by ancient Greek and Roman orators to memorise hours-long speeches.</p><p>Here's how to use it today: Picture a place you know very well — your childhood home, your current house, your favourite park. Now mentally walk through it and place each item you want to remember in a specific spot. When you need to recall, just take that same mental walk.</p><p>Try it now with today's word list. Place each word somewhere vivid and specific. The sillier the image, the better your brain will hold on to it.</p>"
+    }
+  ],
+  "presets": [{ "name": "CP Exercise" }]
+}
+{% endschema %}

@@ -1,0 +1,31 @@
+<section class="cp-section cp-section-bg-green" aria-label="{{ section.settings.theme_title }}">
+  <div class="cp-section-container" style="text-align: center; padding-top: var(--cp-space-xl); padding-bottom: var(--cp-space-xl);">
+    {% if section.settings.week_label != blank %}
+      <p style="font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cp-green-primary); margin-bottom: var(--cp-space-sm);">
+        {{ section.settings.week_label }}
+      </p>
+    {% endif %}
+
+    <h1 class="cp-heading-1" style="margin-bottom: var(--cp-space-md);">
+      {{ section.settings.theme_title }}
+    </h1>
+
+    {% if section.settings.theme_description != blank %}
+      <p class="cp-body-lg" style="max-width: 640px; margin: 0 auto;">
+        {{ section.settings.theme_description }}
+      </p>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "CP Weekly Box Header",
+  "settings": [
+    { "type": "text", "id": "week_label", "label": "Week label", "default": "Week 1" },
+    { "type": "text", "id": "theme_title", "label": "Theme title", "default": "The 'I Walked Into This Room For A Reason' Edition" },
+    { "type": "textarea", "id": "theme_description", "label": "Theme description" }
+  ],
+  "presets": [{ "name": "CP Weekly Box Header" }]
+}
+{% endschema %}
