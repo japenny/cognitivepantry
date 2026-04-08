@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title }} — CognitivePantry</title>
+  {{ 'cp-base.css' | asset_url | stylesheet_tag }}
+  {{ content_for_header }}
+</head>
+<body>
+  <header>
+    <nav class="cp-section-container" style="display: flex; align-items: center; justify-content: space-between; padding-top: var(--cp-space-sm); padding-bottom: var(--cp-space-sm);">
+      <a href="/" style="font-size: var(--cp-font-size-xl); font-weight: 700; color: var(--cp-green-primary); text-decoration: none;">CognitivePantry</a>
+    </nav>
+  </header>
+
+  <main>
+    {{ content_for_layout }}
+  </main>
+
+  <footer>
+    {% render 'cp-disclaimer' %}
+  </footer>
+</body>
+</html>
