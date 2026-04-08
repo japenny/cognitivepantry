@@ -1,0 +1,47 @@
+{
+  "sections": {
+    "main": {
+      "type": "cp-caregiver-resources",
+      "settings": {
+        "heading": "Caregiver Corner",
+        "intro": "Resources, tips, and guidance for family members and caregivers supporting a loved one through CognitivePantry."
+      },
+      "blocks": {
+        "getting-started": {
+          "type": "resource",
+          "settings": {
+            "icon": "🚀",
+            "title": "Getting Started",
+            "content": "<p>Welcome to CognitivePantry. Each weekly box arrives in your loved one's inbox on Monday and contains two brain games, a guided exercise, and a caregiver tip (that's you!).</p><p>The best way to begin is to sit with them for the first session. Help them open the email, walk through the first game together, and let them take the lead. Your role is encouragement, not instruction.</p><p>Most subscribers find a rhythm within two or three weeks. Don't worry if the first session feels a little unfamiliar — that's completely normal.</p>"
+          }
+        },
+        "understanding": {
+          "type": "resource",
+          "settings": {
+            "icon": "🧠",
+            "title": "Understanding Memory Decline",
+            "content": "<p>Mild forgetfulness is a normal part of ageing. Misplacing keys, forgetting a name momentarily, or losing a train of thought are not necessarily signs of serious decline.</p><p>CognitivePantry is designed for general cognitive wellness — not for the treatment or management of diagnosed conditions such as Alzheimer's disease or dementia. If you have concerns about your loved one's memory, please speak with their GP or a specialist.</p><p>What we do know is that staying mentally active, socially engaged, and learning new things are associated with better cognitive health over time. That's exactly what CognitivePantry is built around.</p>"
+          }
+        },
+        "making-fun": {
+          "type": "resource",
+          "settings": {
+            "icon": "🎉",
+            "title": "Making It Fun",
+            "content": "<p>The most important thing you can do is take the pressure off. These are games, not tests. There are no wrong answers that matter, no scores that count toward anything — only the joy of playing.</p><p>A few things that help: celebrate effort, not just results. 'You remembered 9 out of 12 — that's brilliant!' is much more powerful than silence. Share your own struggles too — 'I'd never remember all of those either!'</p><p>Consider making it a weekly ritual. A cup of tea, the weekly box, and 30 minutes together can become something both of you look forward to.</p>"
+          }
+        },
+        "seek-help": {
+          "type": "resource",
+          "settings": {
+            "icon": "🩺",
+            "title": "When To Seek More Help",
+            "content": "<p>CognitivePantry is a wellness product, not a medical service. If you notice any of the following, please consult a healthcare professional:</p><ul><li>Significant changes in memory over a short period</li><li>Getting lost in familiar places</li><li>Difficulty with everyday tasks that were previously routine</li><li>Changes in mood, personality, or behaviour</li><li>Repeated questions or conversations within the same session</li></ul><p>Early assessment can make a meaningful difference. There is no shame in seeking help — it is the most caring thing you can do.</p>"
+          }
+        }
+      },
+      "block_order": ["getting-started", "understanding", "making-fun", "seek-help"]
+    }
+  },
+  "order": ["main"]
+}
